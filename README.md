@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://api.boot.dev/v1/users/public/f3c748cb-b9a1-4fba-a5c0-d690c91647eb/thumbnail" alt="Boot.dev profile card" />
+</p>
 
 <!--
 **VinArcadian/VinArcadian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
